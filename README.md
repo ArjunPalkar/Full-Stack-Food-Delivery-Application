@@ -1,6 +1,3 @@
-Here is your professional, clean, recruiter-ready GitHub README.md version 👇
-You can copy and paste this directly into your README.md.
-
 Full-Stack Food Delivery Application
 
 A scalable, production-ready Full-Stack Food Delivery Web Application built using React.js, Spring Boot, MongoDB, AWS, and Razorpay.
@@ -8,7 +5,7 @@ A scalable, production-ready Full-Stack Food Delivery Web Application built usin
 The system enables customers to browse food items, manage carts, and place secure online orders, while administrators can manage food items, users, and orders through a dedicated dashboard.
 
 
-
+--
 
  Tech Stack
 
