@@ -25,23 +25,35 @@ Cloud & Payments
 Key Features
 
 User Module
+
 Users Dashboard
+
 Secure Registration & Login
+
 Role-Based Authentication (User / Admin)
+
 Browse & Filter Food Items
+
 Add to Cart & Manage Quantities
+
 Dynamic Pricing (Tax & Shipping Calculation)
+
 Secure Online Payments via Razorpay
+
 Order Placement & Order Management
 
 
 Admin Module
+
 Admin Dashboard
+
 Add / Delete Food Items
+
 Upload Food Images to AWS S3
+
 Manage Users
+
 Manage Orders
+
 View Sales & Order Details
 
-
-Secure API Endpoints
