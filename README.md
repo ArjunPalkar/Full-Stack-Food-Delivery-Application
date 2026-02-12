@@ -5,7 +5,7 @@ A scalable, production-ready Full-Stack Food Delivery Web Application built usin
 The system enables customers to browse food items, manage carts, and place secure online orders, while administrators can manage food items, users, and orders through a dedicated dashboard.
 
 
---
+
 
  Tech Stack
 
@@ -24,7 +24,11 @@ Cloud & Payments
 
 
 
+
+
 Key Features
+
+
 
 
 
@@ -45,6 +49,8 @@ Dynamic Pricing (Tax & Shipping Calculation)
 Secure Online Payments via Razorpay
 
 Order Placement & Order Management
+
+
 
 
 
