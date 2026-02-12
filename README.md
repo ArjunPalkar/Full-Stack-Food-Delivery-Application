@@ -30,7 +30,7 @@ Key Features
 
 
 
-User Module
+User
 
 Users Dashboard
 
@@ -52,8 +52,9 @@ Order Placement & Order Management
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+Key Features
 
-Admin Module
+Admin 
 
 Admin Dashboard
 
