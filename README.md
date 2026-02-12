@@ -1,3 +1,31 @@
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+
+
+
 Full-Stack Food Delivery Application
 
 A scalable, production-ready Full-Stack Food Delivery Web Application built using React.js, Spring Boot, MongoDB, AWS, and Razorpay.
