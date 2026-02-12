@@ -1,0 +1,7 @@
+.orders-page table tr {
+    background-color: #ffffff !important;
+}
+
+.orders-page table tr:hover {
+    background-color: #f8f9fa !important;
+}

@@ -1,0 +1,272 @@
+/* Register.css */
+
+.register-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.register-wrapper {
+    display: flex;
+    max-width: 1300px;
+    width: 100%;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.1);
+    min-height: 800px;
+}
+
+.register-left {
+    flex: 1;
+    background: linear-gradient(135deg, #198754 0%, #157347 100%);
+    color: white;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.register-left-content {
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.brand-name {
+    color: white;
+}
+
+.welcome-section h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.benefits {
+    margin: 50px 0;
+}
+
+.benefits-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.benefits-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+
+.benefit-icon {
+    color: #4cd964;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.testimonial {
+    margin-top: 50px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    border-left: 4px solid #4cd964;
+}
+
+.testimonial-icon {
+    font-size: 24px;
+    color: #4cd964;
+    margin-bottom: 15px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.testimonial-author {
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-author strong {
+    font-weight: 600;
+}
+
+.testimonial-author span {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.register-right {
+    flex: 1;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    background: white;
+}
+
+.register-form-wrapper {
+    max-width: 450px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.register-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.register-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.register-form .row {
+    margin: 0 -8px;
+}
+
+.register-form .row>div {
+    padding: 0 8px;
+}
+
+.form-text {
+    font-size: 13px;
+    margin-top: 5px;
+    display: block;
+}
+
+.terms-link {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.terms-link:hover {
+    text-decoration: underline;
+}
+
+.btn-register {
+    background: linear-gradient(135deg, #198754 0%, #157347 100%);
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+}
+
+.btn-register:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.login-text {
+    color: #666;
+    font-size: 15px;
+}
+
+.login-link {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.login-link:hover {
+    color: #0b5ed7;
+    text-decoration: underline;
+}
+
+.security-info {
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.security-icon {
+    color: #198754;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1200px) {
+    .register-wrapper {
+        max-width: 1100px;
+    }
+}
+
+@media (max-width: 992px) {
+    .register-wrapper {
+        flex-direction: column;
+        max-width: 600px;
+    }
+    .register-left,
+    .register-right {
+        padding: 40px 30px;
+    }
+    .register-left {
+        text-align: center;
+    }
+    .welcome-section h1 {
+        font-size: 32px;
+    }
+    .benefits-list li {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .register-form .row {
+        flex-direction: column;
+        margin: 0;
+    }
+    .register-form .row>div {
+        padding: 0;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .register-wrapper {
+        border-radius: 15px;
+    }
+    .register-left,
+    .register-right {
+        padding: 30px 20px;
+    }
+    .brand-name {
+        font-size: 24px;
+    }
+    .welcome-section h1 {
+        font-size: 28px;
+    }
+    .register-title {
+        font-size: 28px;
+    }
+}

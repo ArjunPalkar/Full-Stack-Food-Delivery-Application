@@ -1,0 +1,352 @@
+/* PlaceOrder.css */
+
+
+/* Main container */
+
+.place-order-container {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: calc(100vh - 76px);
+}
+
+
+/* Title styling */
+
+.place-order-title {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-align: center;
+    position: relative;
+    padding-bottom: 1rem;
+}
+
+.place-order-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #0d6efd, #198754);
+    border-radius: 2px;
+}
+
+
+/* Card styling */
+
+.place-order-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-bottom: 2rem;
+    transition: transform 0.3s ease;
+}
+
+.place-order-card:hover {
+    transform: translateY(-5px);
+}
+
+
+/* Card header */
+
+.card-title {
+    color: #333;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.card-title i {
+    color: #0d6efd;
+    font-size: 1.25rem;
+}
+
+
+/* Form styling */
+
+.order-form {
+    width: 100%;
+}
+
+
+/* Form groups */
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.form-label.required::after {
+    content: '*';
+    color: #0d6efd;
+    margin-left: 0.25rem;
+}
+
+.form-control {
+    border: 2px solid #e9ecef;
+    border-radius: 12px;
+    padding: 0.875rem 1rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background-color: #f8f9fa;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    background-color: white;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+.form-control::placeholder {
+    color: #adb5bd;
+}
+
+.input-group-text {
+    background-color: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-right: none;
+    color: #6c757d;
+    font-weight: 500;
+}
+
+
+/* Order summary card */
+
+.order-summary {
+    background: white;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    height: fit-content;
+    position: sticky;
+    top: 2rem;
+}
+
+
+/* Order items */
+
+.order-items {
+    max-height: 300px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.order-items::-webkit-scrollbar {
+    width: 6px;
+}
+
+.order-items::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.order-items::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+.order-items::-webkit-scrollbar-thumb:hover {
+    background: #999;
+}
+
+.order-item {
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.order-item:hover {
+    background-color: #e9ecef;
+    transform: translateX(5px);
+}
+
+.order-item-img {
+    border-radius: 10px;
+    object-fit: cover;
+    border: 2px solid white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.order-item h6 {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.order-item small {
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+
+/* Price breakdown */
+
+.price-breakdown {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 1.5rem;
+    border-radius: 15px;
+    margin: 1.5rem 0;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    font-size: 0.95rem;
+}
+
+.price-row.total {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #198754;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 2px dashed #dee2e6;
+}
+
+.price-breakdown hr {
+    margin: 1.25rem 0;
+    opacity: 0.3;
+}
+
+
+/* Submit button */
+
+.submit-btn {
+    background: linear-gradient(135deg, #198754 0%, #157347 100%);
+    border: none;
+    border-radius: 12px;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: white;
+    width: 100%;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(25, 135, 84, 0.3);
+}
+
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.submit-btn i {
+    font-size: 1.2rem;
+}
+
+
+/* Back to cart button */
+
+.back-cart-btn {
+    border: 2px solid #6c757d;
+    color: #6c757d;
+    border-radius: 12px;
+    padding: 0.875rem;
+    font-weight: 600;
+    width: 100%;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.back-cart-btn:hover {
+    background-color: #6c757d;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(108, 117, 125, 0.3);
+}
+
+
+/* Empty cart message */
+
+.empty-cart-message {
+    text-align: center;
+    padding: 2rem;
+    color: #6c757d;
+}
+
+.empty-cart-message i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    color: #adb5bd;
+}
+
+
+/* Loading spinner */
+
+.spinner-border {
+    width: 1.25rem;
+    height: 1.25rem;
+    border-width: 0.2rem;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 992px) {
+    .order-summary {
+        position: static;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .place-order-container {
+        padding: 1.5rem 0;
+    }
+    .place-order-title {
+        font-size: 1.75rem;
+    }
+    .card-title {
+        font-size: 1.35rem;
+    }
+    .form-control {
+        padding: 0.75rem;
+        font-size: 0.95rem;
+    }
+    .order-item {
+        padding: 0.75rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .place-order-title {
+        font-size: 1.5rem;
+    }
+    .card-title {
+        font-size: 1.25rem;
+    }
+    .submit-btn,
+    .back-cart-btn {
+        padding: 0.75rem;
+        font-size: 1rem;
+    }
+    .order-items {
+        max-height: 250px;
+    }
+}

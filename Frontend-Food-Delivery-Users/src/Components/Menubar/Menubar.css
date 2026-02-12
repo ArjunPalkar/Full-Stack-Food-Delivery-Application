@@ -1,0 +1,239 @@
+/* Menubar.css */
+
+
+/* Navbar styling */
+
+.navbar {
+    background: white !important;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    margin-right: 25px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+
+/* Nav links */
+
+.nav-link {
+    color: #333 !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    margin: 0 0.25rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    background-color: rgba(13, 110, 253, 0.1);
+    color: #0d6efd !important;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: black !important;
+    border-bottom: 2px solid black;
+    background-color: transparent;
+}
+
+
+/* Cart icon */
+
+.cart-icon {
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.cart-icon:hover {
+    transform: scale(1.1);
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: linear-gradient(135deg, #0d6efd 0%, #0d6efd 100%);
+    color: white;
+    font-size: 0.7rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 10px;
+    min-width: 20px;
+    text-align: center;
+    font-weight: bold;
+    animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+
+/* Auth buttons */
+
+.auth-btn {
+    padding: 0.5rem 1.25rem;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-width: 2px;
+}
+
+.auth-btn.btn-outline-primary {
+    color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.auth-btn.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+.auth-btn.btn-outline-success {
+    color: #198754;
+    border-color: #198754;
+}
+
+.auth-btn.btn-outline-success:hover {
+    background-color: #198754;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+}
+
+
+/* User dropdown */
+
+.user-dropdown {
+    position: relative;
+}
+
+.profile-img {
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.profile-img:hover {
+    border-color: #0d6efd;
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+
+/* Dropdown menu */
+
+.dropdown-menu {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    padding: 0.5rem;
+    margin-top: 10px;
+    min-width: 180px;
+}
+
+.dropdown-item {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin: 0.25rem 0;
+    color: #333;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.dropdown-item:hover {
+    background-color: #f8f9fa;
+    color: #0d6efd;
+    transform: translateX(5px);
+}
+
+.dropdown-item i {
+    font-size: 1.1rem;
+    width: 20px;
+}
+
+.dropdown-divider {
+    margin: 0.5rem 0;
+    opacity: 0.2;
+}
+
+
+/* Mobile menu */
+
+.navbar-toggler {
+    border: none;
+    padding: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+
+/* Right menu section */
+
+.menubar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+/* Responsive adjustments */
+
+@media (max-width: 991px) {
+    .menubar-right {
+        gap: 15px;
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid #eee;
+    }
+    .nav-link {
+        margin: 0.25rem 0;
+    }
+    .dropdown-menu {
+        border: 1px solid #eee;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 576px) {
+    .logo {
+        margin-right: 15px;
+    }
+    .auth-btn {
+        padding: 0.4rem 1rem;
+        font-size: 0.9rem;
+    }
+    .cart-icon img {
+        width: 26px;
+        height: 26px;
+    }
+}

@@ -1,0 +1,92 @@
+/* Card styling */
+
+.card {
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+}
+
+
+/* Title */
+
+h3 {
+    font-weight: 600;
+    color: #333;
+}
+
+
+/* Table styling */
+
+.table {
+    margin-bottom: 0;
+}
+
+.table th,
+.table td {
+    vertical-align: middle;
+    text-align: center;
+    padding: 12px;
+}
+
+
+/* Table header */
+
+.table thead th {
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+
+/* Row hover effect */
+
+.table-hover tbody tr:hover {
+    background-color: #f8f9fa;
+    transition: background-color 0.2s ease-in-out;
+}
+
+
+/* Food image */
+
+.table img {
+    border: 1px solid #ddd;
+    padding: 3px;
+    background-color: #fff;
+}
+
+
+/* Delete button */
+
+.btn-danger {
+    padding: 4px 10px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.btn-danger:hover {
+    background-color: #dc3545cc;
+}
+
+
+/* Empty state text */
+
+.text-muted {
+    font-size: 16px;
+}
+
+
+/* Responsive tweaks */
+
+@media (max-width: 768px) {
+    h3 {
+        font-size: 20px;
+    }
+    .table th,
+    .table td {
+        font-size: 14px;
+        padding: 8px;
+    }
+    .table img {
+        width: 45px;
+        height: 45px;
+    }
+}

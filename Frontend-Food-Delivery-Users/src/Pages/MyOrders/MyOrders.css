@@ -1,0 +1,354 @@
+/* MyOrders.css */
+
+
+/* Main container */
+
+.orders-container {
+    padding: 2rem 0;
+    background: #f8f9fa;
+    min-height: calc(100vh - 76px);
+}
+
+
+/* Card styling */
+
+.orders-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+/* Card header */
+
+.orders-header {
+    background: linear-gradient(135deg, #0d6efd 0%, #0b5ed7 100%);
+    color: white;
+    padding: 1.5rem 2rem;
+    border-bottom: none;
+}
+
+.orders-header h4 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.orders-header h4 i {
+    font-size: 1.5rem;
+}
+
+
+/* Card body */
+
+.orders-body {
+    padding: 2rem;
+}
+
+
+/* Loading state */
+
+.orders-loading {
+    padding: 4rem 0;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+    border-width: 0.25rem;
+}
+
+.orders-loading p {
+    margin-top: 1rem;
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+
+/* Empty state */
+
+.orders-empty {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.orders-empty img {
+    opacity: 0.7;
+    margin-bottom: 1.5rem;
+}
+
+.orders-empty h5 {
+    color: #6c757d;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.orders-empty p {
+    color: #adb5bd;
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+
+/* Orders table */
+
+.orders-table {
+    margin-bottom: 0;
+}
+
+.orders-table thead th {
+    background-color: #f8f9fa;
+    border-bottom-width: 2px;
+    font-weight: 600;
+    color: #495057;
+    padding: 1rem 1.25rem;
+    white-space: nowrap;
+}
+
+.orders-table tbody tr {
+    transition: all 0.3s ease;
+}
+
+.orders-table tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.05);
+    transform: translateX(5px);
+}
+
+.orders-table td {
+    padding: 1.25rem;
+    vertical-align: middle;
+    border-color: #eee;
+}
+
+
+/* Order ID column */
+
+.order-id-cell {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.order-id-img {
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #e9ecef;
+    padding: 3px;
+    transition: all 0.3s ease;
+}
+
+.order-id-cell:hover .order-id-img {
+    border-color: #0d6efd;
+    transform: rotate(10deg);
+}
+
+.order-id-text {
+    font-weight: 600;
+    color: #333;
+    font-size: 1rem;
+}
+
+
+/* Items column */
+
+.order-items {
+    max-width: 300px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #6c757d;
+}
+
+
+/* Amount column */
+
+.order-amount {
+    font-weight: 700;
+    color: #198754;
+    font-size: 1.1rem;
+}
+
+
+/* Status column */
+
+.order-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    background-color: rgba(13, 110, 253, 0.1);
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+}
+
+
+/* Status colors */
+
+.text-warning .status-dot {
+    background-color: #ffc107;
+}
+
+.text-info .status-dot {
+    background-color: #0dcaf0;
+}
+
+.text-success .status-dot {
+    background-color: #198754;
+}
+
+.text-danger .status-dot {
+    background-color: #0d6efd;
+}
+
+.text-secondary .status-dot {
+    background-color: #6c757d;
+}
+
+
+/* Date column */
+
+.order-date {
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+
+/* Actions column */
+
+.order-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.action-btn-refresh {
+    border-color: #0d6efd;
+    color: #0d6efd;
+}
+
+.action-btn-refresh:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.action-btn-view {
+    border-color: #0dcaf0;
+    color: #0dcaf0;
+}
+
+.action-btn-view:hover {
+    background-color: #0dcaf0;
+    color: white;
+}
+
+
+/* Card footer */
+
+.orders-footer {
+    background-color: #f8f9fa;
+    border-top: 1px solid #eee;
+    padding: 1rem 2rem;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+
+/* Responsive table */
+
+@media (max-width: 992px) {
+    .orders-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    .orders-table::-webkit-scrollbar {
+        height: 6px;
+    }
+    .orders-table::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+    .orders-table::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 10px;
+    }
+    .orders-table::-webkit-scrollbar-thumb:hover {
+        background: #999;
+    }
+}
+
+@media (max-width: 768px) {
+    .orders-body {
+        padding: 1.5rem;
+    }
+    .orders-table thead th,
+    .orders-table td {
+        padding: 0.75rem 1rem;
+    }
+    .order-actions {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+    .action-btn {
+        width: 32px;
+        height: 32px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .orders-header {
+        padding: 1.25rem 1.5rem;
+    }
+    .orders-header h4 {
+        font-size: 1.5rem;
+    }
+    .orders-body {
+        padding: 1.25rem;
+    }
+    .order-id-cell {
+        gap: 0.75rem;
+    }
+    .order-id-img {
+        width: 40px;
+        height: 40px;
+    }
+}
