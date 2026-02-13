@@ -3,7 +3,7 @@
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/63e931e1f4065e63ab5bcda22877ad2118e4dba1/Screenshot%202026-02-11%20170257.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/d570de31750c483fe7fb306f7fbe1042ee32b1c6/Screenshot%202026-02-11%20171756.png)
 ![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
-![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
+![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/1e917bce6565ba6533c89e99ede93827cdf474a2/Screenshot%202026-02-11%20170605.png)
 ![](https://github.com/ArjunPalkar/ai-multifeature-app/blob/a87f9e43a1c82a3f2e6c3ed15a72ba2c9a2bfeb1/Screenshot%202025-11-11%20182952.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/26c2a5065c59ab5f8c1b1e73b9bb6537407eeb51/Screenshot%202026-02-05%20193156.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/f559229639e99bd7d8f92a77b172bc398de0cb50/Screenshot%202026-02-05%20191754.png)
