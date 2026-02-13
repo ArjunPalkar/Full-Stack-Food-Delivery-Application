@@ -1,4 +1,4 @@
-Users Dashboard
+User Dashboard
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/48ad8ac8a5b9aa3ed645bfef77a7545c8088f05a/Screenshot%202026-02-11%20170241.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/63e931e1f4065e63ab5bcda22877ad2118e4dba1/Screenshot%202026-02-11%20170257.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/1ebdfe35cda7fbd29d840127c726b5479bf132ef/Screenshot%202026-02-11%20170615.png)
@@ -10,8 +10,7 @@ Users Dashboard
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/b94579598030b197bdc7cf9f16c95d5aae850332/Screenshot%202026-02-11%20172044.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/26c2a5065c59ab5f8c1b1e73b9bb6537407eeb51/Screenshot%202026-02-05%20193156.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/f0d71233d04cdb3903a2eb2cf67ab395d814cba4/Screenshot%202026-02-11%20171806.png)
-
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Admin Dashboard
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/f559229639e99bd7d8f92a77b172bc398de0cb50/Screenshot%202026-02-05%20191754.png)
 ![](https://github.com/ArjunPalkar/Full-Stack-Food-Delivery-Application/blob/f145bac5e46f6c97fa29898287ffd126cee886de/Screenshot%202026-02-11%20170803.png)
@@ -51,7 +50,7 @@ Key Features
 
 User
 
-Users Dashboard
+User Dashboard
 
 Secure Registration & Login
 
